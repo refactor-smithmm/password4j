@@ -28,4 +28,6 @@ public interface HashingFunction
     Hash hash(String plain,String salt);
 
     boolean check(String plain, String hashed);
+
+    Hash update(String plain, String salt, HashingFunction hashingFunction);
 }
