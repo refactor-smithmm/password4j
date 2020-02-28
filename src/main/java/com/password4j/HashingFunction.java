@@ -29,5 +29,7 @@ public interface HashingFunction
 
     boolean check(String plain, String hashed);
 
+    boolean check(String plain, String hashed, String salt);
+
     Hash update(String plain, String salt, HashingFunction hashingFunction);
 }
