@@ -284,11 +284,11 @@ public class PBKDF2FunctionTest
         CompressedPBKDF2Function compressed = CompressedPBKDF2Function.getInstance(hmac, iterations, length);
 
         // THEN
-        Assert.assertEquals(hmac, pbkdf2.getAlgorithm());
+        Assert.assertEquals(hmac.name(), pbkdf2.getAlgorithm());
         Assert.assertEquals(iterations, pbkdf2.getIterations());
         Assert.assertEquals(length, pbkdf2.getLength());
-        Assert.assertEquals("PBKDF2Function[4|5|7]", pbkdf2.toString());
-        Assert.assertEquals("CompressedPBKDF2Function[4|5|7]", compressed.toString());
+        Assert.assertEquals("PBKDF2Function[SHA384|5|7]", pbkdf2.toString());
+        Assert.assertEquals("CompressedPBKDF2Function[SHA384|5|7]", compressed.toString());
     }
 
 }
